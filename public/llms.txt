@@ -34,6 +34,7 @@ Listed newest first.
 
 ## Selected work
 
+- [Double Shot](https://apps.apple.com/us/app/double-shot/id6744997464): iOS app that predicts how alert you will be and tells you when to have your coffee, using your sleep data and calendar
 - [MetaFixer](https://metafixer.kochie.io): Adds missing metadata to photos exported from Facebook so they import with the correct date and location
 - [Touch Typer](https://touch-typer.kochie.io): Open-source typing tutor for Linux, Windows and macOS
 - [Contact Tracing](https://ct.vercel.app): Contact-tracing demonstration built on the AWS Cloud Development Kit

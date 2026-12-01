@@ -8,6 +8,7 @@ import CT from '@/images/markus-winkler-zYBR4TN46EE-unsplash.jpg'
 import BenchTop from '@/images/brett-garwood-asZVvgMGshc-unsplash.jpg'
 import TouchTyper from '@/images/demo.jpg'
 import MetaFixer from '@/images/metafixer.png'
+import DoubleShot from '@/images/double-shot.png'
 import { SectionHeader } from '@/components/SectionHeader/SectionHeader'
 
 const projects: {
@@ -17,6 +18,14 @@ const projects: {
   link: string
   id: string
 }[] = [
+  {
+    image: DoubleShot,
+    title: 'Double Shot',
+    description:
+      'iOS app that predicts how alert you will be and tells you when to have your coffee, using your sleep data and calendar. Built on a peer-reviewed caffeine-dosing model.',
+    link: 'https://apps.apple.com/us/app/double-shot/id6744997464',
+    id: '9',
+  },
   {
     image: MetaFixer,
     title: 'MetaFixer',
